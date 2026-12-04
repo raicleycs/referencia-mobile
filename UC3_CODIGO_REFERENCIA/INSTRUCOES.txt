@@ -1,0 +1,8 @@
+Código de referência da Aula 02 - Diário de Campo
+
+1. Crie um projeto Expo blank-typescript com o comando da apostila.
+2. Instale react-native-safe-area-context.
+3. Copie App.tsx e a pasta src/ deste ZIP para a raiz do projeto.
+4. Inicie com npx.cmd expo start.
+
+O material demonstra cadastro local em memória. A atividade individual exige melhorias próprias.
